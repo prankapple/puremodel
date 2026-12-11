@@ -1,5 +1,5 @@
 # =============================================================================
-# name_model.py -- a tiny neural network that learns to invent names.
+# puremodel.py -- a tiny neural network that learns to invent names.
 # Pure Python. ZERO imports. Run:  python name_model.py
 #
 # Architecture (a small "Bengio-style" character-level language model):
