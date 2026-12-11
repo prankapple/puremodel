@@ -255,7 +255,7 @@ class PureModel:
             total -= ln(probs[ys[i]])
         return total / n
 
-    def train(self, steps=None, verbose=True, log_every=100):
+    def train(self, steps=None, verbose=False, log_every=100):
         """Train the model and return self."""
         steps = self.steps if steps is None else steps
         if steps < 1:
@@ -342,7 +342,7 @@ class PureModel:
 
 def train_model(**kwargs):
     """Convenience function: create, train, and return a PureModel."""
-    verbose = kwargs.pop("verbose", True)
+    verbose = kwargs.pop("verbose", False)
     model = PureModel(**kwargs)
     return model.train(verbose=verbose)
 
